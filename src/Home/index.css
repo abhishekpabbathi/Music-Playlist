@@ -1,0 +1,135 @@
+.bg-container-home {
+  height: 100vh;
+  width: 100vw;
+}
+.top-container {
+  padding-left: 50px;
+  padding-bottom: 10px;
+  font-size: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  height: 60vh;
+  width: 100vw;
+  color: white;
+  background-size: cover;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/music-playlist/music-playlist-Edsheeran-bg.png');
+}
+.singer-name {
+  color: white;
+}
+.text-search-div {
+  color: white;
+
+  background-color: #152850;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 100px;
+  padding-left: 95px;
+  padding-top: 30px;
+}
+.input-icon-div {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 10px;
+  padding: 3px;
+  border: solid white;
+  border-radius: 5px;
+  background-color: transparent;
+}
+.search-input {
+  background-color: transparent;
+
+  height: 30px;
+  width: 200px;
+  border: none;
+  font-size: 20px;
+  color: white;
+  padding: 10px;
+}
+.search-icon {
+  background-color: #152850;
+  height: 25px;
+  width: 25px;
+}
+.music-list-div {
+  padding-left: 50px;
+  padding-top: 10px;
+  background-color: #152850;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 97vw;
+}
+.image-title-div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+.name-genre-div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.image {
+  height: 100px;
+  width: 150px;
+}
+.duration-deleteIcon-div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 30px;
+  padding-right: 100px;
+}
+.subtitle-searchDiv-div {
+}
+.bottom-div {
+  background-color: #152850;
+    width: 100vw;
+}
+@media (min-height: 700px) {
+  .bottom-div {
+    background-color: #152850;
+    width: 100vw;
+  }
+}
+
+.duration {
+  font-weight: bold;
+  font-size: 30px;
+}
+.genre {
+  color: #3b82f6;
+}
+.deleteIcon {
+  height: 30px;
+  width: 30px;
+  cursor: pointer;
+}
+.notFound-div {
+  height: 40vh;
+  width: 100vw;
+  background-color: #152850;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.button {
+  border: none;
+  background-color: transparent;
+  color: white;
+}
+.name {
+  font-size: 30px;
+}
